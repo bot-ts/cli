@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is legacy and no longer maintained.** Development has moved to the [bot-ts/dev](https://github.com/bot-ts/dev) monorepo, under [`packages/cli`](https://github.com/bot-ts/dev/tree/master/packages/cli). Please open issues and pull requests there.
+
 <div align="center">
   <h1> @ghom/bot.ts-cli </h1><p> CLI for make Discord bots in TypeScript quickly with discord.js v14. </p>
   <div class="banner">
